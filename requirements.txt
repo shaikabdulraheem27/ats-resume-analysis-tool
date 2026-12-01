@@ -2,11 +2,9 @@ langchain
 langchain-core
 langchain-community
 pypdf
-pymupdf
-langchain-huggingface 
-sentence-transformers
 python-dotenv
 groq
 fastapi
 uvicorn[standard]
 python-multipart
+langchain-google-genai
