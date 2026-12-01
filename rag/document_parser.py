@@ -33,9 +33,9 @@ class DocumentParser:
             # C:\Users\...\AppData\Local\Temp\tmpabc123.pdf
             tmp_path=tmp.name
 
-            #calling the pdf loader function
-            loader = PyPDFLoader(tmp_path)
-            docs = await loader.aload()
+        #calling the pdf loader function
+        loader = PyPDFLoader(tmp_path)
+        docs = await loader.aload()
 
         
         return docs
