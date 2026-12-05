@@ -59,7 +59,7 @@ form.addEventListener("submit", async (event) => {
 
 
     //performing fetch operation
-    const response = await fetch("http://127.0.0.1:8000/upload", {
+    const response = await fetch("https://ats-resume-analysis-tool-ck7u.onrender.com", {
         method: "POST",
         body: formdata
 
